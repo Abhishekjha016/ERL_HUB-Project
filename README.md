@@ -1,7 +1,7 @@
 
 # ERL-HUB
 
-ERL-HUB (Post-Earthquake Emergency Relief Logistics Hub) is a console-based C++17 application for managing relief supplies, vehicles, missions, and emergency medical requests.
+ERL-HUB (Post-Earthquake Emergency Relief Logistics Hub) is a C++17 command-line simulation and logistics management system designed for multi-agency disaster response. It coordinates central depot supplies, specialized relief vehicles, and urgent medical requests while serving as a comprehensive, practical implementation of OOP and STL concepts.
 
 ## Features
 
